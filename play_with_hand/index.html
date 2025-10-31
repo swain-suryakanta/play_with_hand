@@ -264,11 +264,11 @@
 				
 				// Add trail effect
 				effects.trails.push({
-				x: pa[0], y: pa[1],
-				life: 30,
-				alpha: 0.8
+					x: pa[0], y: pa[1],
+					life: 30,
+					alpha: 0.8
 				});
-
+			}
 			ctx.stroke();
 		}
 
@@ -286,14 +286,14 @@
 					drawRing(x, y, 8, t * 0.05 + i * 0.2, "#ffffff");
 					// Add energy particles around fingertips
 					if (Math.random() < 0.3) {
-					effects.energy.push({
-						x: x + (Math.random() - 0.5) * 20,
-						y: y + (Math.random() - 0.5) * 2,
-						vx: (Math.random() - 0.5) * 2,
-						vy: (Math.random() - 0.5) * 2,
-						life: 60,
-						color: `hsl(${200 + Math.random() * 60}, 80%, 70%)`
-					});
+						effects.energy.push({
+							x: x + (Math.random() - 0.5) * 20,
+							y: y + (Math.random() - 0.5) * 2,
+							vx: (Math.random() - 0.5) * 2,
+							vy: (Math.random() - 0.5) * 2,
+							life: 60,
+							color: `hsl(${200 + Math.random() * 60}, 80%, 70%)`
+						});
 					}
 				}
 			}
